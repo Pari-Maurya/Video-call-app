@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Calling app</title>
+</head>
+<body>
+  <div>
+    <header>
+      <h1>Welcome to Video Calling App</h1>
+      <button onclick="joinMeeting()">Join meeting</button>
+    </header>
+    <main>
+      <div id="grid">
+      <video class="tile"id="local-video" autoplay muted></video>
+      </div>
+    </main>
+    <footer> 
+      powered by Pari Maurya
+    </footer>
+  </div>
+  <script src="client.js"></script>
+  <script src="/socket.io/socket.io.js"></script>
+</body>
+</html>
